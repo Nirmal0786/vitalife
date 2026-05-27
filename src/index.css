@@ -1,0 +1,6 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: 'DM Sans', sans-serif; background: #FAFAF8; color: #1C1C1A; -webkit-font-smoothing: antialiased; overscroll-behavior: none; }
+button { font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+::-webkit-scrollbar { width: 0; }
